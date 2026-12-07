@@ -1,6 +1,6 @@
 {
   "season": "2026-2027",
-  "updated": "2026-12-06T14:39:03.316Z",
+  "updated": "2026-12-07T17:27:35.162Z",
   "phase": "regular-season",
   "group": "B",
   "source": "https://nm1.ffbb.com/saison-reguliere",
@@ -69,13 +69,22 @@
       "officialRank": 7
     },
     {
+      "id": "247",
+      "name": "Lorient",
+      "abbr": "CEP",
+      "wins": 6,
+      "losses": 7,
+      "points": 19,
+      "officialRank": 8
+    },
+    {
       "id": "13305",
       "name": "Tours",
       "abbr": "TMB",
       "wins": 5,
       "losses": 8,
       "points": 18,
-      "officialRank": 8
+      "officialRank": 9
     },
     {
       "id": "2937",
@@ -84,7 +93,7 @@
       "wins": 5,
       "losses": 8,
       "points": 18,
-      "officialRank": 9
+      "officialRank": 10
     },
     {
       "id": "1719",
@@ -93,15 +102,6 @@
       "wins": 5,
       "losses": 8,
       "points": 18,
-      "officialRank": 10
-    },
-    {
-      "id": "247",
-      "name": "Lorient",
-      "abbr": "CEP",
-      "wins": 5,
-      "losses": 7,
-      "points": 17,
       "officialRank": 11
     },
     {
@@ -118,8 +118,8 @@
       "name": "Laval",
       "abbr": "USL",
       "wins": 2,
-      "losses": 10,
-      "points": 14,
+      "losses": 11,
+      "points": 15,
       "officialRank": 13
     }
   ],
@@ -960,9 +960,9 @@
       "round": 14,
       "home": "15605",
       "away": "247",
-      "played": false,
-      "homeScore": null,
-      "awayScore": null
+      "played": true,
+      "homeScore": 83,
+      "awayScore": 86
     },
     {
       "id": "r15-14016-345",
@@ -4839,423 +4839,466 @@
       },
       "minutes": 40,
       "source": "https://nm1.ffbb.com/saison-reguliere/match/876876-fougeres-challans"
+    },
+    {
+      "id": "r14-15605-247",
+      "date": "2026-12-06 17:00",
+      "round": 14,
+      "home": "15605",
+      "away": "247",
+      "played": true,
+      "homeScore": 83,
+      "awayScore": 86,
+      "homeBox": {
+        "points": 83,
+        "minutes": 45,
+        "twoMade": 18,
+        "twoAttempted": 37,
+        "threeMade": 8,
+        "threeAttempted": 29,
+        "ftMade": 23,
+        "ftAttempted": 30,
+        "offensiveRebounds": 10,
+        "defensiveRebounds": 23,
+        "turnovers": 16
+      },
+      "awayBox": {
+        "points": 86,
+        "minutes": 45,
+        "twoMade": 19,
+        "twoAttempted": 32,
+        "threeMade": 10,
+        "threeAttempted": 31,
+        "ftMade": 18,
+        "ftAttempted": 26,
+        "offensiveRebounds": 13,
+        "defensiveRebounds": 31,
+        "turnovers": 22
+      },
+      "minutes": 45,
+      "source": "https://nm1.ffbb.com/saison-reguliere/match/876874-laval-lorient"
     }
   ],
   "boxScoreSources": {
     "r1-13305-33": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876795-angers-tours",
-      "retrieved": "2026-12-06T14:39:04.046Z",
-      "sha256": "60935612810f9482b1fcf45a90d81128bb2bba2a3f8bff4f9c28dd7cf2f7cc30"
+      "retrieved": "2026-12-07T17:27:36.030Z",
+      "sha256": "eb0cb759eb282eba516995783eab394a39760019bc0537add4b93c6df287711c"
     },
     "r1-2937-296": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876799-tarbes-lourdes-bordeaux",
-      "retrieved": "2026-12-06T14:39:04.293Z",
-      "sha256": "87dca6f8901f059292c5b69debe8ada450aa6a3e3b5015dd22295dec88cc51f8"
+      "retrieved": "2026-12-07T17:27:36.344Z",
+      "sha256": "b705c5001de6af18922188f121cc9fdc7c6a565bc6f0004cb0d2c57d60177fcf"
     },
     "r1-14016-1719": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876798-les-sables-d-olonne-chartres",
-      "retrieved": "2026-12-06T14:39:04.419Z",
-      "sha256": "4d756e9a78ba28132fa3267fbdb2c79762de557b7e0660a6423a3e479cf64f45"
+      "retrieved": "2026-12-07T17:27:36.571Z",
+      "sha256": "e3107aebf4fe1b6ba909c937ed4b3f6fb6d17eb7030813ac2a86562e2bc31a19"
     },
     "r1-15605-247": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876796-lorient-laval",
-      "retrieved": "2026-12-06T14:39:04.536Z",
-      "sha256": "576a699b8011d2de1565c4ea6116cdb321402066ee0976f6c20df6fb78d4069c"
+      "retrieved": "2026-12-07T17:27:36.676Z",
+      "sha256": "3c35d56831b87fe6a9a8a5a8e0af5ee6708074ac59b0c003d3f9766bd773fc27"
     },
     "r2-13305-247": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876802-tours-lorient",
-      "retrieved": "2026-12-06T14:39:04.705Z",
-      "sha256": "0072b9ad346b2cc063cdee2cb444d72f8d6fdfb0c86e3ede76b49f8c5e126a5e"
+      "retrieved": "2026-12-07T17:27:37.012Z",
+      "sha256": "d4f4d6500c041ab9eeebdc508c52034df202b9d4c7b0724dfbb8f2df389f7b3d"
     },
     "r2-296-33": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876805-bordeaux-angers",
-      "retrieved": "2026-12-06T14:39:05.038Z",
-      "sha256": "2d82476cddb02589048a3797facc7dd440d093b900987377cb2c92d13e68b887"
+      "retrieved": "2026-12-07T17:27:37.100Z",
+      "sha256": "543f9dcd5edf8da02202a811d17586d6cdc910adf4e99fae69a65623b6cf81bc"
     },
     "r2-14016-345": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876803-fougeres-les-sables-d-olonne",
-      "retrieved": "2026-12-06T14:39:05.131Z",
-      "sha256": "677057c7723c4c1bec295a9a03bce3b3338fdcc5a5c7422b1bb1c9482223a60a"
+      "retrieved": "2026-12-07T17:27:37.295Z",
+      "sha256": "674c98095752d57e3c2491240641e136c6cf5c439a740ee1ad92b4712f659ca2"
     },
     "r2-1719-341": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876804-chartres-challans",
-      "retrieved": "2026-12-06T14:39:05.276Z",
-      "sha256": "274f56808fab1826909d57e3eb867cff842650b20cc4edfd84c527501e968f7f"
+      "retrieved": "2026-12-07T17:27:37.392Z",
+      "sha256": "6075dde7064a455c28ee3e104d9431b4ad72797b37e643dd111c51777f4bc424"
     },
     "r2-1844-1902": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876801-toulouse-rennes",
-      "retrieved": "2026-12-06T14:39:05.374Z",
-      "sha256": "7929fcbf11f02fa652718e50b6a66d796ee6836d12204c190dfb2fb3e2f57468"
+      "retrieved": "2026-12-07T17:27:37.588Z",
+      "sha256": "8c00779aea9ce8b0cacae917d49cb81e8dd0080803250262d6bf4c0a2ff181d6"
     },
     "r2-269-2937": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876800-vitre-tarbes-lourdes",
-      "retrieved": "2026-12-06T14:39:05.521Z",
-      "sha256": "9433cd0930a386b95760a75e7b9c8dd310cbe144f3ad19a654dd0f5f49620487"
+      "retrieved": "2026-12-07T17:27:37.684Z",
+      "sha256": "21177daaefcdceb737c6eda0b3ca42171412cb6832cb1ca54fff63fd72399b93"
     },
     "r3-13305-296": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876811-tours-bordeaux",
-      "retrieved": "2026-12-06T14:39:05.618Z",
-      "sha256": "ee256a12b9ccb36e67189233030a87bd22dce66616fa4a35e18c82ac0e85debc"
+      "retrieved": "2026-12-07T17:27:37.885Z",
+      "sha256": "43f89e4a76a94e62a143baa67c2768066089edbed62288c5358153cf5ff96ced"
     },
     "r3-15605-1902": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876809-rennes-laval",
-      "retrieved": "2026-12-06T14:39:05.768Z",
-      "sha256": "dee906f28d959cd951da5341c71b7c5e4081b3f3fe48b5c9162a20452679fda2"
+      "retrieved": "2026-12-07T17:27:37.984Z",
+      "sha256": "211347848dc543b89f6ede3eb1634145a65532c0eac45ea2bd59e37cdf4511d8"
     },
     "r3-33-345": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876810-angers-fougeres",
-      "retrieved": "2026-12-06T14:39:05.864Z",
-      "sha256": "609fbf7fbd67561dbb6b9899be00ccb97449ecd3c0d7c4d2e608e5d067a311ff"
+      "retrieved": "2026-12-07T17:27:38.185Z",
+      "sha256": "0f0983c4f6bbe7ce3100ac4ad37872caf6432d86b8b523e2ba197e22af345076"
     },
     "r3-14016-341": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876808-challans-les-sables-d-olonne",
-      "retrieved": "2026-12-06T14:39:06.019Z",
-      "sha256": "33659ebebc9ba16218d190f78accf41d58f4310320236abc9a3e72579b8c6b03"
+      "retrieved": "2026-12-07T17:27:38.284Z",
+      "sha256": "e976c4e226465e0b93d0885b78131b54487a28c7198f1a8cc02b38367245ad24"
     },
     "r3-247-269": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876806-lorient-vitre",
-      "retrieved": "2026-12-06T14:39:06.119Z",
-      "sha256": "65793fcb42ec599c0389ababbe41ac2d84f492d09e753d3aaf72de175a0f0b5c"
+      "retrieved": "2026-12-07T17:27:38.485Z",
+      "sha256": "2f9ce5d1b22bbca1344df2845a6d4e97ba32d3ac7fc79ba912a816346661230f"
     },
     "r4-247-296": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876815-bordeaux-lorient",
-      "retrieved": "2026-12-06T14:39:06.282Z",
-      "sha256": "3110ea19b3926d33488a3df5bbec8541f68aa1080e3c7c53ab1861ef681b7934"
+      "retrieved": "2026-12-07T17:27:38.587Z",
+      "sha256": "4addd23d444e35f3e79d8568f20cf2f03e3da3265f29fad1ddefe92119d5ad59"
     },
     "r4-13305-1844": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876812-toulouse-tours",
-      "retrieved": "2026-12-06T14:39:06.387Z",
-      "sha256": "9badb1be20f5aa764c5ad7d897305dae040c8eb91a0f31f2c7e34d95b003451b"
+      "retrieved": "2026-12-07T17:27:38.807Z",
+      "sha256": "4df79bd45f79f068f1a95c868c3ecf84827f1f9023d1a6c5c16261181a441c66"
     },
     "r4-1719-1902": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876814-chartres-rennes",
-      "retrieved": "2026-12-06T14:39:06.540Z",
-      "sha256": "a809c51f10c796cbe932805c7dcc9b29b2a340e434ffeeb7aa60fc7827b0ee1e"
+      "retrieved": "2026-12-07T17:27:39.047Z",
+      "sha256": "f9ea70aea7258f47a2d6633a3f9e2da4586dc3487f6ff12fdf0798c0f5983b30"
     },
     "r4-2937-345": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876813-fougeres-tarbes-lourdes",
-      "retrieved": "2026-12-06T14:39:06.637Z",
-      "sha256": "56a5ce0deb2150303320205b55e3acac877391167b4570366cef116c0b4ddbae"
+      "retrieved": "2026-12-07T17:27:39.135Z",
+      "sha256": "40ec9a715feed9946ded6d07edee9e4e31c7da947dee2a015546721593c9cc76"
     },
     "r4-15605-341": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876816-laval-challans",
-      "retrieved": "2026-12-06T14:39:06.789Z",
-      "sha256": "91b0d6b7ad3b093ffe17e4fcd73c84ec029061d450392f7bcdbb37d47d93976b"
+      "retrieved": "2026-12-07T17:27:39.346Z",
+      "sha256": "df6a18b221405b47adf62404f98890eb10d42e6f57025f447a75ae8a212dc2ff"
     },
     "r5-15605-296": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876821-bordeaux-laval",
-      "retrieved": "2026-12-06T14:39:06.888Z",
-      "sha256": "7e25343dd9d8e8fba3708bb9af2360f76b2db502c1ae356b6896613b1674ea73"
+      "retrieved": "2026-12-07T17:27:39.431Z",
+      "sha256": "84909264f1884c06b8da45911bd17af462810b4e1cf287a50a1595ee1d5e3308"
     },
     "r5-13305-269": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876818-tours-vitre",
-      "retrieved": "2026-12-06T14:39:07.035Z",
-      "sha256": "90ff6313c4c6bfd54de1e38ba2af7fdf4d3951782206cce1bf8e83b12b28dbb5"
+      "retrieved": "2026-12-07T17:27:39.634Z",
+      "sha256": "58d9659573033b656ae5a3c238545e550fc35f206cbf96ef5c57e6edfef4f31f"
     },
     "r5-14016-1902": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876820-rennes-les-sables-d-olonne",
-      "retrieved": "2026-12-06T14:39:07.135Z",
-      "sha256": "94f536515333ac1d11bd4fa215f41ba372ec9cf1467afb35917c6e4c815c8bc5"
+      "retrieved": "2026-12-07T17:27:39.726Z",
+      "sha256": "c9bc08e93434b863151cb907f2f9214f1565a8c9e4f47d2186edce93dfb62660"
     },
     "r5-1719-2937": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876823-tarbes-lourdes-chartres",
-      "retrieved": "2026-12-06T14:39:07.283Z",
-      "sha256": "5dc10bb18411dbd4240cd7c6df1fb568d9cdce0282529b61a8536b81216a4ca4"
+      "retrieved": "2026-12-07T17:27:39.929Z",
+      "sha256": "9d89d31bf46d2377c4a58040b696784ca5a9fbea51089a135f34db8f2af02d2e"
     },
     "r5-1844-33": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876819-angers-toulouse",
-      "retrieved": "2026-12-06T14:39:07.385Z",
-      "sha256": "76182ed51c6b3547f75dc98d6cc481f5d7f921699018b3747f06ff5a6b50c028"
+      "retrieved": "2026-12-07T17:27:40.022Z",
+      "sha256": "9cbe152aef729afeb84eabe222d11955c37552c2841e082ffe7d0a4d561745f1"
     },
     "r5-247-345": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876822-lorient-fougeres",
-      "retrieved": "2026-12-06T14:39:07.536Z",
-      "sha256": "75249cc0a745ec71f718b381a94fac942e2cc062e16e64390bee7254ab2e6839"
+      "retrieved": "2026-12-07T17:27:40.234Z",
+      "sha256": "d65e1a08c21a65a99f973673f02b6bc3570d335ba0aa73758202cbd8a30b8ef1"
     },
     "r1-341-345": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876797-challans-fougeres",
-      "retrieved": "2026-12-06T14:39:07.780Z",
-      "sha256": "45091bc5a9d00bb80f0b68dfb75ef9c8580bafad87f508973ed661bef8a65fd6"
+      "retrieved": "2026-12-07T17:27:40.325Z",
+      "sha256": "cc748095f1a169cc0cc06a7e8dcfedf51ec62ed1100298284d1445b578ddd868"
     },
     "r6-13305-14016": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876824-les-sables-d-olonne-tours",
-      "retrieved": "2026-12-06T14:39:07.861Z",
-      "sha256": "a0e66917f80996ebfdd918e680d4ddcc27af66a5ed7aa9c751394db07e33a9c9"
+      "retrieved": "2026-12-07T17:27:40.534Z",
+      "sha256": "769f53c41b9535602899d6daf6a5d21472a1a511e72eeee0e249f9f76ccc81bd"
     },
     "r6-15605-2937": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876825-laval-tarbes-lourdes",
-      "retrieved": "2026-12-06T14:39:08.010Z",
-      "sha256": "07c19d36e42999618720216ca38f9d91bf548f881bf175544f33e989539367cd"
+      "retrieved": "2026-12-07T17:27:40.626Z",
+      "sha256": "1cb73d95deb21024ed9c5c0bc5597c4353cdd39f7db805da7dc1c6f042b6cb2e"
     },
     "r6-1719-33": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876829-chartres-angers",
-      "retrieved": "2026-12-06T14:39:08.103Z",
-      "sha256": "30ca861d65ab2d297d4bd5df697f912bf2fd4053b9467ec7612a649fb11e7b05"
+      "retrieved": "2026-12-07T17:27:40.835Z",
+      "sha256": "61e4963310d1462fcc65fd2deb1ba45f0daf5307183b00af50b411c1db17b809"
     },
     "r6-1844-247": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876827-toulouse-lorient",
-      "retrieved": "2026-12-06T14:39:08.253Z",
-      "sha256": "834b72ac376767354546504156d29d1941139ed2103e68df2fefda8f62b93ca7"
+      "retrieved": "2026-12-07T17:27:40.980Z",
+      "sha256": "b99ab9f647062d186f96e9fd897caf342137c9aeedebe1ec981166be15013b17"
     },
     "r6-1902-341": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876826-challans-rennes",
-      "retrieved": "2026-12-06T14:39:08.343Z",
-      "sha256": "f469ba053370e3ddbd746a84cefeca5cc57ce3d8310d56e09d663470e7ce0ffa"
+      "retrieved": "2026-12-07T17:27:41.131Z",
+      "sha256": "5bf1b1a9b8b6502798984382105355ccf00ea5a5cdc7ceb1e2309d71bef8659f"
     },
     "r6-269-296": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876828-vitre-bordeaux",
-      "retrieved": "2026-12-06T14:39:08.490Z",
-      "sha256": "8c814dff6761a6e7ba2eccab0c1a5bff55abda59b566084666eea4b335022ed4"
+      "retrieved": "2026-12-07T17:27:41.276Z",
+      "sha256": "f644d6e3532ac8777200803a1150771110b4930d4397ff1df3833b80cb1df037"
     },
     "r7-13305-1719": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876834-tours-chartres",
-      "retrieved": "2026-12-06T14:39:08.578Z",
-      "sha256": "ad7db445ec4137be8ba3fc921f5f7ac5eaaaca49147d3217907dc4a28aa9e4fd"
+      "retrieved": "2026-12-07T17:27:41.418Z",
+      "sha256": "0f935f17574aaa23d65002d25490f976d178ace1d0e49bb2901729d7b7c64e2d"
     },
     "r7-15605-33": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876832-angers-laval",
-      "retrieved": "2026-12-06T14:39:08.729Z",
-      "sha256": "b7dcf459aa80682c02dd6e1640bb14bc62686e079f7dd035e054dc6d502acdc7"
+      "retrieved": "2026-12-07T17:27:41.561Z",
+      "sha256": "4a311879f5a934ec068804e03bbac2e3c9917269fd013c01713755064352f73c"
     },
     "r7-1844-296": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876830-bordeaux-toulouse",
-      "retrieved": "2026-12-06T14:39:08.822Z",
-      "sha256": "ed91d69ea6102e5b1b9d7d4fe566d38d18e81f119f7cf01d959129cc4407ac96"
+      "retrieved": "2026-12-07T17:27:41.713Z",
+      "sha256": "c4397267fcf44df91242b3223e25b804691afbf214674fdd51d50a74d8a0a955"
     },
     "r7-2937-341": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876835-tarbes-lourdes-challans",
-      "retrieved": "2026-12-06T14:39:08.990Z",
-      "sha256": "a864ed9e01afb4c1c6f83cfb89d5c5acdf4a3adddef2556086d32e7824dc0231"
+      "retrieved": "2026-12-07T17:27:41.851Z",
+      "sha256": "9ab1c96e10abce2ccf7aaac515b42d0447e7614f8f75b256eb6112b35b8ea3c5"
     },
     "r7-14016-247": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876831-lorient-les-sables-d-olonne",
-      "retrieved": "2026-12-06T14:39:09.131Z",
-      "sha256": "96955e94177967a5b7bb3f0cfac5b947d723285e2db41ff26aea65f8dd7cefc6"
+      "retrieved": "2026-12-07T17:27:42.006Z",
+      "sha256": "60eee40b8378562e0b3abbea719ab5e92c4f695242d9eea4d14d174299104bfa"
     },
     "r7-269-345": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876833-vitre-fougeres",
-      "retrieved": "2026-12-06T14:39:09.247Z",
-      "sha256": "e8d973f8a2ae0b084383bdd57d018cc175e63d2129d3403102dd5a1b6ccb3543"
+      "retrieved": "2026-12-07T17:27:42.136Z",
+      "sha256": "62abd06851367fabd7691ad73b299b82cb0facb88135c98e721910ee0ad6237f"
     },
     "r8-14016-296": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876840-les-sables-d-olonne-bordeaux",
-      "retrieved": "2026-12-06T14:39:09.364Z",
-      "sha256": "a7da598e3ff461776521ef88cb7734118a8ea61d26d705e83a36600fadcbd952"
+      "retrieved": "2026-12-07T17:27:42.294Z",
+      "sha256": "2204acf863acf45ae56e8cadf4ff9a47bbc1e1b9badc7cb6c4ebfe9f93cf5af5"
     },
     "r8-13305-15605": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876837-laval-tours",
-      "retrieved": "2026-12-06T14:39:09.496Z",
-      "sha256": "058d8a86a6f0ae33e59d300ec228c90ee0fd664e8f0233b02c7303fbd75d17b1"
+      "retrieved": "2026-12-07T17:27:42.437Z",
+      "sha256": "07e519273914e638af3dfb1ef4eef9b6df25847cac6242cbb30c7ec40937fdb4"
     },
     "r8-1719-247": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876839-chartres-lorient",
-      "retrieved": "2026-12-06T14:39:09.598Z",
-      "sha256": "cbd8e5b1143c42199734f2fb067e48622d7cccdfeaee7ab3f1a77dbc9823ee45"
+      "retrieved": "2026-12-07T17:27:42.589Z",
+      "sha256": "fedb94eb1e2281a1bac177ab4d3e49e28336830db87ef15b0b228cbf79c3b5b4"
     },
     "r8-1844-269": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876836-toulouse-vitre",
-      "retrieved": "2026-12-06T14:39:09.735Z",
-      "sha256": "25ac915eb46b001007e7bb353bfa573ea9671742825b298c0ad3eb1463c17ef8"
+      "retrieved": "2026-12-07T17:27:42.733Z",
+      "sha256": "78ddaeddbf2295116dbbbf9bdeabb4bf212f57131c49a1c8eff8259f0d6a4099"
     },
     "r8-1902-345": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876838-fougeres-rennes",
-      "retrieved": "2026-12-06T14:39:09.831Z",
-      "sha256": "7a4ba8ce56db1381576cdb7c0389f1b2a87b41f3ea94614e964278da5e378947"
+      "retrieved": "2026-12-07T17:27:42.878Z",
+      "sha256": "94edef7b5448504e2068e2c7fe64541c9733fbeb6920ab6423c01228e1bf2083"
     },
     "r8-33-341": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876841-challans-angers",
-      "retrieved": "2026-12-06T14:39:09.974Z",
-      "sha256": "1144d665edc6b101e2d134aea0d918ca720d63a8beaf9cae16d9daedc0c584f6"
+      "retrieved": "2026-12-07T17:27:43.016Z",
+      "sha256": "c088e223b06d4e7552eae32ea4d34bbb94286655997fb88269c67b85cac9b3b2"
     },
     "r1-1902-269": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876794-rennes-vitre",
-      "retrieved": "2026-12-06T14:39:10.061Z",
-      "sha256": "decf4d8a7dc8ce70803d45c884214c41d9781de222519abcf34fd201dbeb3683"
+      "retrieved": "2026-12-07T17:27:43.173Z",
+      "sha256": "20d85cd684cf2883193671836d395817275f843ffbf88096e31e9cb4fe0a5d9d"
     },
     "r9-1719-296": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876846-bordeaux-chartres",
-      "retrieved": "2026-12-06T14:39:10.237Z",
-      "sha256": "7842f213cbbbdce8d446f2fc886e82fb9d553b0097def96d4ed13d10f7e0d364"
+      "retrieved": "2026-12-07T17:27:43.311Z",
+      "sha256": "d5532b89bbb9eca261d0b52cb1c617b894099917946adfd9e83cad9a109174c6"
     },
     "r9-13305-341": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876847-tours-challans",
-      "retrieved": "2026-12-06T14:39:10.377Z",
-      "sha256": "71c0de5948a026a6f63045fabcb783a24c1fef0227f198a6f1d5b670e380807e"
+      "retrieved": "2026-12-07T17:27:43.466Z",
+      "sha256": "dbb18a6d5d2c283b213e19a90326da0d10eeaa219b96ccdd63fc3beca6d5ccb7"
     },
     "r9-14016-33": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876843-angers-les-sables-d-olonne",
-      "retrieved": "2026-12-06T14:39:10.483Z",
-      "sha256": "c6f0e33df5ff9c316e79a88c31fcbf1477ce6e130ed16e5ada5cd091a4a18679"
+      "retrieved": "2026-12-07T17:27:43.595Z",
+      "sha256": "b94208760f739e34d6c57a0975cb26cfd389d31c3ff524433f054260d4273b6e"
     },
     "r9-1902-2937": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876842-tarbes-lourdes-rennes",
-      "retrieved": "2026-12-06T14:39:10.604Z",
-      "sha256": "9e494422edb4169fa49c2d26ddf51af4fb98fb5aff7d930bb18480ccf3a2b883"
+      "retrieved": "2026-12-07T17:27:43.751Z",
+      "sha256": "5d859099f42dc4b412d723a88dadc85fa8040c7a1e01b7325ca5547413567ebb"
     },
     "r9-15605-269": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876844-vitre-laval",
-      "retrieved": "2026-12-06T14:39:10.722Z",
-      "sha256": "fca8a0e915441ca1e55ef2a7de595187aafe92096b4659be7a70e0d834c7efd0"
+      "retrieved": "2026-12-07T17:27:43.884Z",
+      "sha256": "f313c7171dda150f7175e8249e70539942ba30bcedcf525ebe0354b064e9bd30"
     },
     "r9-1844-345": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876845-toulouse-fougeres",
-      "retrieved": "2026-12-06T14:39:10.841Z",
-      "sha256": "1fd1a43b6cf64173772e69db71bbe8f62a46ce0c4861f28f6dcd6bc0aceea3bc"
+      "retrieved": "2026-12-07T17:27:44.043Z",
+      "sha256": "704d0bbbf53247ab0cee459aeb658646eab525abc552f6917831ccf397d1aaca"
     },
     "r10-15605-1844": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876850-laval-toulouse",
-      "retrieved": "2026-12-06T14:39:10.964Z",
-      "sha256": "2f6d33f6543b91e9aa7d71b06414441778279067dcc190f7b67f0df384d9641e"
+      "retrieved": "2026-12-07T17:27:44.173Z",
+      "sha256": "a72282f08f1d1f6ebc3a3a3e1e0e20dae65b8782c72872881d3ed548965f4291"
     },
     "r10-13305-1902": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876849-rennes-tours",
-      "retrieved": "2026-12-06T14:39:11.091Z",
-      "sha256": "b35a12f0d3029f667eacf0d5d424d184462c6ecbc3930dd59a404f184c653e89"
+      "retrieved": "2026-12-07T17:27:44.334Z",
+      "sha256": "b2a83a461923913ac6f58447e1f506f1b4bf0e668b471e259a705a64fe9510e0"
     },
     "r10-14016-2937": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876851-les-sables-d-olonne-tarbes-lourdes",
-      "retrieved": "2026-12-06T14:39:11.209Z",
-      "sha256": "8967d26ea5393849ca95270f2f5311648d45de15a0ccc24394ca5bcd939a5776"
+      "retrieved": "2026-12-07T17:27:44.456Z",
+      "sha256": "5f762c45318537792d517f895d9f1ca0d14dff8c66c6f78dc65bc3112b9492f1"
     },
     "r10-1719-269": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876848-chartres-vitre",
-      "retrieved": "2026-12-06T14:39:11.321Z",
-      "sha256": "ec0f183d7f738f6ac0b4f22923b25bce6e2a8936300f889461f69da3ed2e2b67"
+      "retrieved": "2026-12-07T17:27:44.622Z",
+      "sha256": "6b6268de9ba005a8f52c7055990996fcb16d4a43fe7d0bccb197e45fecc72479"
     },
     "r10-247-341": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876852-challans-lorient",
-      "retrieved": "2026-12-06T14:39:11.493Z",
-      "sha256": "49f5c2a4b3b3339c3cf5b245642c10525c6edf3e7cab4a34c3a7d1714f79e68f"
+      "retrieved": "2026-12-07T17:27:44.746Z",
+      "sha256": "ec88073f1c95d5047a2e8f6cd0e027447fe7888e74865a940afeb73ae3c4a6e2"
     },
     "r10-296-345": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876853-fougeres-bordeaux",
-      "retrieved": "2026-12-06T14:39:11.602Z",
-      "sha256": "b5f56a78f12ee1b2f866d0df8cbd1cd028e801f9d4039f427783830f6ef65d75"
+      "retrieved": "2026-12-07T17:27:44.910Z",
+      "sha256": "376bc185b30186bc76d969030413566d656a7ce72486487356aa4f757ecf75e6"
     },
     "r11-15605-345": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876857-laval-fougeres",
-      "retrieved": "2026-12-06T14:39:11.730Z",
-      "sha256": "add778250718d779a1fb4c675cc207be1c52554e8a0ab81e48d2677a319e1413"
+      "retrieved": "2026-12-07T17:27:45.028Z",
+      "sha256": "63517620a73ffe34cd62e5f930b13bc73cf0af8513e3e2b4095f1b2a6e701ac4"
     },
     "r11-1902-33": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876855-angers-rennes",
-      "retrieved": "2026-12-06T14:39:11.833Z",
-      "sha256": "3558456dcce5e18b226320eb1afe2b5754c53734112c574b78d8e6e2c53f7472"
+      "retrieved": "2026-12-07T17:27:45.223Z",
+      "sha256": "02842283247d1bb08666abf6e4323a669c60218ea59092c673e2da790e048897"
     },
     "r11-296-341": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876859-bordeaux-challans",
-      "retrieved": "2026-12-06T14:39:11.960Z",
-      "sha256": "7fc3e8ca9dcee8a53ca9073be979e86037d71eba5e42a3c69b08b218c08a063a"
+      "retrieved": "2026-12-07T17:27:45.363Z",
+      "sha256": "26a1d168d57015672d476f8f816f0f2bc1197773e6d1dea8ced63f47df5f2565"
     },
     "r11-14016-269": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876856-vitre-les-sables-d-olonne",
-      "retrieved": "2026-12-06T14:39:12.067Z",
-      "sha256": "dbf4c4a82afce6c89c60813c1d9128108267d334afdfe3dc0d60aff1384fd028"
+      "retrieved": "2026-12-07T17:27:45.525Z",
+      "sha256": "02bee77140d4bcb78caa16cd3ad593d41d06774d8760b680519fc434ffb73005"
     },
     "r11-1719-1844": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876858-toulouse-chartres",
-      "retrieved": "2026-12-06T14:39:12.191Z",
-      "sha256": "2e73d3333041006ab9fb6566bda00fa9ebab04b0b9acf813026d73f5ac8c4a4d"
+      "retrieved": "2026-12-07T17:27:45.649Z",
+      "sha256": "1f0b9562304a0a05cb663c5a318360ecadf10e7ac32790176985143ead5532d6"
     },
     "r11-247-2937": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876854-lorient-tarbes-lourdes",
-      "retrieved": "2026-12-06T14:39:12.300Z",
-      "sha256": "b9ccb33c65e2b982c9bbbe6e627250ce9fbcb0bb98c84295574d709eec432ab1"
+      "retrieved": "2026-12-07T17:27:45.816Z",
+      "sha256": "a649811b6c63ac5f219fc8a9caaa2cbebd1d99c9a7b365c63a1c646921c9e327"
     },
     "r12-13305-345": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876861-fougeres-tours",
-      "retrieved": "2026-12-06T14:39:12.419Z",
-      "sha256": "55f7077ec7ac8179a0ec6d8e3769e33265fc8744d5234a67922ec4495425d97e"
+      "retrieved": "2026-12-07T17:27:45.932Z",
+      "sha256": "4cf1bff5f919d557d209a724a08d2fed8b2244fdc883d4e30766b0210471ab5f"
     },
     "r12-14016-1844": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876862-les-sables-d-olonne-toulouse",
-      "retrieved": "2026-12-06T14:39:12.545Z",
-      "sha256": "ae20be1abdb1b553d485e2b7589eacbfe6488ead26a4a73ed3d507b19a9a2e85"
+      "retrieved": "2026-12-07T17:27:46.104Z",
+      "sha256": "9dc7c412b2ca58a0f2d9b7da113b836d0df66f999779b0f83a6b1eb4adbd9826"
     },
     "r12-1902-247": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876863-rennes-lorient",
-      "retrieved": "2026-12-06T14:39:12.652Z",
-      "sha256": "325af9b61668c39a0b9232f8fa4954985fbbaa1f9083aeddf3d9ce104014681a"
+      "retrieved": "2026-12-07T17:27:46.287Z",
+      "sha256": "6c619f49d1685c35c6be42c50f3f51e8940b540f73bfc47ffe52eea332f5b598"
     },
     "r12-2937-33": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876865-tarbes-lourdes-angers",
-      "retrieved": "2026-12-06T14:39:12.786Z",
-      "sha256": "3a80b6f2fb936e796ab64f152218f62aec6dcdb9e4671d57b02e758da29df1f2"
+      "retrieved": "2026-12-07T17:27:46.392Z",
+      "sha256": "e03307753c9da4399514a540a0a708be1acd01380358de52d725c1b4ed436242"
     },
     "r12-15605-1719": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876864-chartres-laval",
-      "retrieved": "2026-12-06T14:39:12.880Z",
-      "sha256": "f65540620b5710715e0a6fae356915b40c536f29e030268ea3bfb20823664050"
+      "retrieved": "2026-12-07T17:27:46.570Z",
+      "sha256": "b376242416a84eb9d3395670a4929f81a0b97303bad0833b19b076a688875c4a"
     },
     "r12-269-341": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876860-challans-vitre",
-      "retrieved": "2026-12-06T14:39:13.018Z",
-      "sha256": "23b8149caa0297bb2bf47c1eada141868f5e88c6ed1c599ecb0e9f8f458c172c"
+      "retrieved": "2026-12-07T17:27:46.683Z",
+      "sha256": "fabf674a0495b28d7f3e73edaa54bffdabcfceffd148387e0216556acd49e740"
     },
     "r13-14016-15605": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876869-les-sables-d-olonne-laval",
-      "retrieved": "2026-12-06T14:39:13.149Z",
-      "sha256": "bb08c4d726f2f0b278fc3082d835e6fd36d2d973ca106450eee602165a7d1e99"
+      "retrieved": "2026-12-07T17:27:46.854Z",
+      "sha256": "d311fdc48691654240600a601deb116dd55825fd212ba908975f43e9e29d94cd"
     },
     "r13-1902-296": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876867-bordeaux-rennes",
-      "retrieved": "2026-12-06T14:39:13.257Z",
-      "sha256": "e8ef61a69a3cc570462e22a168b85c0ed5ed0c98bbaec220ff88cbe5d0ade834"
+      "retrieved": "2026-12-07T17:27:46.968Z",
+      "sha256": "3781a59dc164590180723074aca666669b58d9248a093c991b98336202bac642"
     },
     "r13-247-33": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876868-angers-lorient",
-      "retrieved": "2026-12-06T14:39:13.380Z",
-      "sha256": "58d83c99a307c16b5d6b5c706a30c5527ec0b6b406e0ef378aa91452203a00c7"
+      "retrieved": "2026-12-07T17:27:47.138Z",
+      "sha256": "272345465fcce3ed9d65e3eb23b979e4ef4e5d097778ade84d52d207fe2ee6e6"
     },
     "r13-1719-345": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876870-fougeres-chartres",
-      "retrieved": "2026-12-06T14:39:13.468Z",
-      "sha256": "a27d28ebf2d484d52fa0d7a69b0949bc6d5165078ca9b1809849ffbb5d11c705"
+      "retrieved": "2026-12-07T17:27:47.263Z",
+      "sha256": "38bd7c8b6785924c01710e02050f7e9b08593d2b07ff7667ae659f48e0cc0ad0"
     },
     "r13-1844-341": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876871-toulouse-challans",
-      "retrieved": "2026-12-06T14:39:13.594Z",
-      "sha256": "b27d4f0cd89a04768404f186c70a73f2ab55e47dfd764d7cd95869fc8b0e11bc"
+      "retrieved": "2026-12-07T17:27:47.425Z",
+      "sha256": "6c0f688f1e3f0e019a57e26118460eb131929fedf15f2f617e6acb4696d9f016"
     },
     "r13-13305-2937": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876866-tours-tarbes-lourdes",
-      "retrieved": "2026-12-06T14:39:13.730Z",
-      "sha256": "fbb57e22d9033a8241dfb633e9f23870da8c1dd934db8952f43f5cfbf3e81f03"
+      "retrieved": "2026-12-07T17:27:47.560Z",
+      "sha256": "ac1427c672e945336700e8b34dee59b581852a07a8d7e64a53698d8b0d27c302"
     },
     "r4-269-33": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876817-vitre-angers",
-      "retrieved": "2026-12-06T14:39:13.841Z",
-      "sha256": "b0ed3c31c356851e1f65008783e8f0b494d509c02190499dc606902e99e5eaff"
+      "retrieved": "2026-12-07T17:27:47.710Z",
+      "sha256": "d25172c0dfaa78b81c3f3009ed80c52e089ccf4b91196a7cd521ecdc5066b2dc"
     },
     "r3-1844-2937": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876807-tarbes-lourdes-toulouse",
-      "retrieved": "2026-12-06T14:39:13.932Z",
-      "sha256": "448d15b95fded8b704d71a0d20e1be896531dc2446c19c72725bc542066086a4"
+      "retrieved": "2026-12-07T17:27:47.850Z",
+      "sha256": "1739cf7aa9e54f7a73283d986dcb17345a4bcaf670a4aafbc61d604afc4b7211"
     },
     "r14-13305-33": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876877-tours-angers",
-      "retrieved": "2026-12-06T14:39:14.071Z",
-      "sha256": "332b70cd285a26efb8ac2a13c1cbfd7a6ea7c9e7d5a201c115181ae4ec87956e"
+      "retrieved": "2026-12-07T17:27:47.966Z",
+      "sha256": "da8fc7a2e6c468d5f343e6e8a38c02334a0a1ee64241ffb3d01f40f9892cba89"
     },
     "r14-2937-296": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876872-bordeaux-tarbes-lourdes",
-      "retrieved": "2026-12-06T14:39:14.167Z",
-      "sha256": "10d3680072b00af568ffece06dc406d907137294bbb8930665a88eb17bd41379"
+      "retrieved": "2026-12-07T17:27:48.135Z",
+      "sha256": "f9bd88be0a4a9e024d17fa2edd9f0aaa787da5c537dbdab7e692b0534cddb235"
     },
     "r14-14016-1719": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876875-chartres-les-sables-d-olonne",
-      "retrieved": "2026-12-06T14:39:14.297Z",
-      "sha256": "2c2f16e0d5ee3718a3d6a0d5a2dfe187bd50bb0e4fe4d5ab10c02fe02a5d795e"
+      "retrieved": "2026-12-07T17:27:48.302Z",
+      "sha256": "01154968d4377914a6a3a454f29eaf7e1e7c6343386511f7d7f46d31dba5612b"
     },
     "r14-1902-269": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876873-vitre-rennes",
-      "retrieved": "2026-12-06T14:39:14.381Z",
-      "sha256": "68fcd94f4f5191ce42308caee1d4f2af1bf4aeb2f28f13dc0425d4b7a6251fa2"
+      "retrieved": "2026-12-07T17:27:48.405Z",
+      "sha256": "5fb059cbd71d65f99aa49e525b1505ebb39f91d692e3eb39b9a5cd3d7dd564ba"
     },
     "r14-341-345": {
       "url": "https://nm1.ffbb.com/saison-reguliere/match/876876-fougeres-challans",
-      "retrieved": "2026-12-06T14:39:14.524Z",
-      "sha256": "64b904114d7d54b73da309bb3f129a9f11a93b19ad80d967059a608658855dc9"
+      "retrieved": "2026-12-07T17:27:48.585Z",
+      "sha256": "3bf604102dce6ce9450ce764aacbd6fe02cdedf7b0e01fa4158635f573f1b52a"
+    },
+    "r14-15605-247": {
+      "url": "https://nm1.ffbb.com/saison-reguliere/match/876874-laval-lorient",
+      "retrieved": "2026-12-07T17:27:48.695Z",
+      "sha256": "14c139a0896a0b838be7776ea841c6079a036b953a5bf14e8208b541b9f169f8"
     }
   }
 }

@@ -35,6 +35,11 @@
     "abbr": "TBC"
   },
   {
+    "id": "247",
+    "name": "Lorient",
+    "abbr": "CEP"
+  },
+  {
     "id": "13305",
     "name": "Tours",
     "abbr": "TMB"
@@ -48,11 +53,6 @@
     "id": "1719",
     "name": "Chartres",
     "abbr": "CCB"
-  },
-  {
-    "id": "247",
-    "name": "Lorient",
-    "abbr": "CEP"
   },
   {
     "id": "296",
