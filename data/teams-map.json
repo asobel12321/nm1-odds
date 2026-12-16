@@ -10,6 +10,11 @@
     "abbr": "VCB"
   },
   {
+    "id": "345",
+    "name": "Fougères",
+    "abbr": "PFB"
+  },
+  {
     "id": "14016",
     "name": "Les Sables d'Olonne",
     "abbr": "LSV"
@@ -18,11 +23,6 @@
     "id": "269",
     "name": "Vitré",
     "abbr": "AVB"
-  },
-  {
-    "id": "345",
-    "name": "Fougères",
-    "abbr": "PFB"
   },
   {
     "id": "33",
@@ -45,14 +45,14 @@
     "abbr": "BOR"
   },
   {
-    "id": "2937",
-    "name": "Tarbes Lourdes",
-    "abbr": "UTL"
-  },
-  {
     "id": "13305",
     "name": "Tours",
     "abbr": "TMB"
+  },
+  {
+    "id": "2937",
+    "name": "Tarbes Lourdes",
+    "abbr": "UTL"
   },
   {
     "id": "1719",
