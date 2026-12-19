@@ -15,11 +15,6 @@
     "abbr": "PFB"
   },
   {
-    "id": "14016",
-    "name": "Les Sables d'Olonne",
-    "abbr": "LSV"
-  },
-  {
     "id": "269",
     "name": "Vitré",
     "abbr": "AVB"
@@ -33,6 +28,11 @@
     "id": "247",
     "name": "Lorient",
     "abbr": "CEP"
+  },
+  {
+    "id": "14016",
+    "name": "Les Sables d'Olonne",
+    "abbr": "LSV"
   },
   {
     "id": "1844",
