@@ -108,5 +108,12 @@ export function createSeasonSampler(
       },
     });
   }
-  return { sampleWins, rank, pointsFor, remainingCounts };
+  // Read the latest simulated result without consuming another random draw.
+  function homeWon(id: string) {
+    const index = indexes.get(id);
+    if (index === undefined) throw new Error("Unknown unplayed fixture " + id);
+    const { forced, forecast } = fixtures[index];
+    return forced ? forced === "home" : draws[index] < forecast.homeWinProbability;
+  }
+  return { sampleWins, rank, pointsFor, remainingCounts, homeWon };
 }

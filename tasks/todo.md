@@ -81,3 +81,8 @@ Published PR12 on 21 November 2026. The source had removed standings rows and re
 
 - [x] Replace the likely-record window with supported records through the first exact 100% qualification estimate, inclusive.
 - [x] Verify and publish; current display ends at 14–10.
+
+## Phase 2 guide
+- [x] Verify FFBB Article 1 and distinguish the current 13-team schedule.
+- [x] Model the opening record and both sides of each upcoming game.
+- [x] Test the shared draws and carry-over calculation.
