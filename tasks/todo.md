@@ -86,3 +86,4 @@ Published PR12 on 21 November 2026. The source had removed standings rows and re
 - [x] Verify FFBB Article 1 and distinguish the current 13-team schedule.
 - [x] Model the opening record and both sides of each upcoming game.
 - [x] Test the shared draws and carry-over calculation.
+- [x] Remove redundant finishing-position chart and retain the headline qualify/miss split.
