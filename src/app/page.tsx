@@ -78,9 +78,7 @@ export default async function Home() {
           <span className="brand-mark">V</span> VITRÉ{" "}
           <span className="brand-sub">/ THE TOP SEVEN RACE</span>
         </Link>
-        <a href={SOURCE_URL} target="_blank" rel="noreferrer">
-          FFBB official ↗
-        </a>
+        <Link href="/phase-2" className="phase-link">Phase 2 guide →</Link>
       </nav>
       <main className="wrap" data-model-version={MODEL_CONFIG.modelVersion}>
         <header className="intro">

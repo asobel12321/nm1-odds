@@ -1,0 +1,223 @@
+.guide {
+  padding-bottom: 72px;
+}
+.guide h1 {
+  font-size: clamp(42px, 6.5vw, 88px);
+  letter-spacing: -0.055em;
+  line-height: 1.05;
+  margin: 32px 0 16px;
+  font-weight: 650;
+}
+.guide em,
+.guide .sweep,
+.guide .peak {
+  color: var(--green);
+}
+.guide .swept {
+  color: #a4452c;
+}
+.guide p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #526459;
+  max-width: 790px;
+  margin: 8px 0 16px;
+}
+.guide .lead {
+  font-size: 18px;
+  max-width: 680px;
+}
+.picker,
+.metric,
+.picks button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.picker {
+  justify-content: flex-start;
+  margin: 26px 0 16px;
+  scroll-margin: 18px;
+  flex-wrap: wrap;
+}
+.picker select {
+  background: white;
+  border: 1px solid #c4d0c6;
+  padding: 10px;
+  border-radius: 9px;
+  max-width: 100%;
+  font-size: 15px;
+}
+.picker button,
+.rules a {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.opening,
+.picks {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 18px;
+}
+.paper,
+.scorecard,
+.picks article {
+  background: white;
+  border: 1px solid var(--line);
+  padding: clamp(18px, 3vw, 36px);
+  border-radius: 22px;
+  min-width: 0;
+}
+.scorecard {
+  background: #163e30;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.scorecard .eyebrow,
+.scorecard .score {
+  color: #cdf097;
+}
+.scorecard p {
+  color: #d5e2d9;
+  margin-bottom: 28px;
+}
+.score {
+  font:
+    650 clamp(80px, 9vw, 132px)/1.15 var(--font-display),
+    sans-serif;
+  letter-spacing: -0.06em;
+  margin: 12px 0;
+}
+.metric {
+  border-top: 1px solid #ffffff30;
+  padding: 12px 0;
+  font-size: 15px;
+}
+.metric b {
+  font-size: 20px;
+}
+.bars > div {
+  display: grid;
+  grid-template-columns: 46px 1fr 62px;
+  gap: 10px;
+  align-items: center;
+  font-size: 14px;
+  margin-top: 12px;
+  font-variant-numeric: tabular-nums;
+}
+.bars strong {
+  text-align: right;
+}
+.bars span,
+.bars i {
+  display: block;
+  background: #eff2eb;
+  border-radius: 8px;
+  height: 10px;
+}
+.bars i {
+  background: #85ae8a;
+  min-width: 2px;
+}
+.bars .peak i {
+  background: var(--green);
+}
+.rooting,
+.rules,
+.rivals {
+  margin-top: 44px;
+}
+.guide .eyebrow + h2 {
+  margin-top: 10px;
+}
+.picks {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 22px;
+}
+.picks article {
+  padding: 22px;
+}
+.picks h3 {
+  font-size: 20px;
+  margin: 10px 0 16px;
+}
+.picks button {
+  background: #f2f5ef;
+  width: 100%;
+  text-align: left;
+  margin-top: 6px;
+  padding: 10px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+.picks button:hover,
+.picks button[aria-pressed="true"] {
+  background: var(--green);
+  color: white;
+}
+.rivals table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+.rivals td,
+.rivals th {
+  padding: 11px 0;
+  text-align: right;
+  border-bottom: 1px solid var(--line);
+}
+.rivals td:first-child,
+.rivals th:first-child {
+  text-align: left;
+}
+.guide details {
+  margin-top: 16px;
+}
+.guide summary {
+  font-weight: 600;
+  cursor: pointer;
+}
+.rules {
+  font-size: 14px;
+}
+@media (max-width: 900px) {
+  .picks {
+    grid-template-columns: 1fr 1fr;
+  }
+  .opening {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 610px) {
+  .picks {
+    grid-template-columns: 1fr;
+  }
+  .rivals table {
+    font-size: 13px;
+  }
+  .guide h2 {
+    font-size: 22px;
+  }
+  .guide .lead {
+    font-size: 16px;
+  }
+  .picker label {
+    width: 100%;
+  }
+  .picker select {
+    flex: 1;
+    min-width: 0;
+  }
+  .guide .intro {
+    flex-wrap: wrap;
+  }
+}
+.picks small {
+  display: block;
+  font-size: 11px;
+  margin-top: 4px;
+  opacity: 0.83;
+}

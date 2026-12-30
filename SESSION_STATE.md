@@ -29,3 +29,6 @@ GitHub tests/build and Vercel: PASS. Production HTTP: PASS, exact four expected 
 
 ## Next Steps
 Release complete; Active checkout synced.
+
+## Phase 2 guide · 30 December 2026
+Branch codex/phase-two. Added /phase-2, homepage navigation, a shared sampler result accessor and carry-over tests. All 50 local tests passed. Article 1 retains direct results between same-group teams. Lower-group projections assume the actual 13-team schedule. Verify the hosted build and live route after merge.
