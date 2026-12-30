@@ -67,6 +67,9 @@ export default async function Home() {
     }));
   const samples =
     cache?.focusWinTable?.rows.filter((row) => row.samples >= 100) ?? [];
+  const certainIndex = samples.findIndex((row) => row.noPlayoffs === 0);
+  const targetRows =
+    certainIndex < 0 ? samples : samples.slice(0, certainIndex + 1);
   const target = selectWinTarget(cache?.focusWinTable);
   return (
     <div className="site-shell">
@@ -275,25 +278,17 @@ export default async function Home() {
               reaching that record in the simulation.
             </p>
             <div className="win-targets">
-              {samples
-                .filter(
-                  (row) =>
-                    row.wins >= Math.round(expectedWins) - 2 &&
-                    row.wins <= Math.round(expectedWins) + 2,
-                )
-                .map((row) => (
-                  <div className="target-row" key={row.wins}>
-                    <strong>
-                      {row.wins}–{row.losses}
-                    </strong>
-                    <span className="mini-track">
-                      <span
-                        style={{ width: `${100 * (1 - row.noPlayoffs)}%` }}
-                      />
-                    </span>
-                    <strong>{(100 * (1 - row.noPlayoffs)).toFixed(1)}%</strong>
-                  </div>
-                ))}
+              {targetRows.map((row) => (
+                <div className="target-row" key={row.wins}>
+                  <strong>
+                    {row.wins}–{row.losses}
+                  </strong>
+                  <span className="mini-track">
+                    <span style={{ width: `${100 * (1 - row.noPlayoffs)}%` }} />
+                  </span>
+                  <strong>{(100 * (1 - row.noPlayoffs)).toFixed(1)}%</strong>
+                </div>
+              ))}
             </div>
             <p className="footnote">
               Only records with at least 100 simulated samples are shown. A win
