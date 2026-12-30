@@ -35,3 +35,6 @@ Branch codex/phase-two. Added /phase-2, homepage navigation, a shared sampler re
 
 ## Qualification-only homepage
 Phase 2 guide verified live in PR14, including scenario selection and reset. On codex/qualification-only the homepage keeps the qualify/miss split and drops the finish histogram and unused styles. Simulation and standings unchanged.
+
+## Phase 2 rooting summary
+codex/rooting-summary adds season-wide guidance near the top of /phase-2. Baseline simulations compare qualifying with 7+ carried wins across each non-Vitré fixture. Highlight up to three clubs per direction averaging at least one percentage point. Current leaders are Angers for and Lorient against. No projection parameters changed.

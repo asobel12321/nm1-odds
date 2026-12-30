@@ -9,6 +9,10 @@ test("each season retains only same-group opponents and reproduces top-seven odd
   const data = loadData();
   const focus = findFocusTeamId(data);
   const result = buildPhaseTwo(data, 300);
+  assert.ok(
+    result.interests.every((t) => t.id !== focus && Number.isFinite(t.impact)),
+  );
+  assert.equal(result.interests.length, data.teams.length - 1);
   const sum = (xs: number[]) => xs.reduce((a, b) => a + b, 0);
   for (const view of [
     result.baseline,
@@ -54,4 +58,5 @@ test("a completed season keeps both direct results against the six other qualifi
   const result = buildPhaseTwo(data, 10);
   assert.equal(result.baseline.records[12], 10);
   assert.equal(result.games.length, 0);
+  assert.ok(result.interests.every((t) => t.impact === 0));
 });

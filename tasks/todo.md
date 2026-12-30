@@ -87,3 +87,4 @@ Published PR12 on 21 November 2026. The source had removed standings rows and re
 - [x] Model the opening record and both sides of each upcoming game.
 - [x] Test the shared draws and carry-over calculation.
 - [x] Remove redundant finishing-position chart and retain the headline qualify/miss split.
+- [x] Add dynamic season-long rooting interests to the Phase 2 introduction.
