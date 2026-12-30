@@ -221,3 +221,19 @@
   margin-top: 4px;
   opacity: 0.83;
 }
+.season-guide {
+  margin: 22px 0;
+  padding: 16px 20px;
+  border-left: 4px solid var(--green);
+  background: white;
+  border-radius: 0 14px 14px 0;
+}
+.season-guide h2 {
+  font-size: 21px;
+}
+.guide .season-guide p {
+  margin: 6px 0 0;
+  max-width: 850px;
+  font-size: 16px;
+  color: var(--foreground);
+}

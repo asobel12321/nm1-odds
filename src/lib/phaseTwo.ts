@@ -32,6 +32,10 @@ export function buildPhaseTwo(data: DataFile, simulations = 20000) {
       wins: base[t.id],
       losses: past.filter((g) => opponent(g) === t.id).length - base[t.id],
     }));
+  // Compare both outcomes of every non-Vitré fixture in the baseline draws.
+  const fixtures = data.games
+    .filter((g) => !g.played && g.home !== focus && g.away !== focus)
+    .map((g) => ({ g, homeCount: 0, homeSuccess: 0, awaySuccess: 0 }));
   function run(n: number, game?: Game, side?: GameResult) {
     const sampler = createSeasonSampler(
       data,
@@ -79,6 +83,15 @@ export function buildPhaseTwo(data: DataFile, simulations = 20000) {
         if (homeWon === (g.home === focus)) carried++;
       }
       (upper ? records : lower)[carried]++;
+      if (!game) {
+        const success = upper && carried >= PLAYOFF_CUTOFF;
+        for (const f of fixtures) {
+          if (sampler.homeWon(f.g.id)) {
+            f.homeCount++;
+            if (success) f.homeSuccess++;
+          } else if (success) f.awaySuccess++;
+        }
+      }
     }
     return {
       n,
@@ -91,6 +104,26 @@ export function buildPhaseTwo(data: DataFile, simulations = 20000) {
     };
   }
   const baseline = run(simulations);
+  const interests = opponents
+    .map((team) => {
+      const swings = fixtures
+        .filter(
+          (f) =>
+            (f.g.home === team.id || f.g.away === team.id) &&
+            f.homeCount >= 100 &&
+            simulations - f.homeCount >= 100,
+        )
+        .map((f) => {
+          const diff =
+            f.homeSuccess / f.homeCount -
+            f.awaySuccess / (simulations - f.homeCount);
+          return f.g.home === team.id ? diff : -diff;
+        });
+      const impact =
+        swings.reduce((sum, x) => sum + x, 0) / (swings.length || 1);
+      return { ...team, impact };
+    })
+    .sort((a, b) => b.impact - a.impact);
   const names = Object.fromEntries(data.teams.map((t) => [t.id, t.name]));
   const round = nextScenarioRound(data);
   const games = (round?.games ?? [])
@@ -108,6 +141,6 @@ export function buildPhaseTwo(data: DataFile, simulations = 20000) {
       };
     })
     .sort((a, b) => Math.abs(b.swing) - Math.abs(a.swing));
-  return { baseline, games, round: round?.roundNumber, opponents };
+  return { interests, baseline, games, round: round?.roundNumber, opponents };
 }
 export type PhaseTwo = ReturnType<typeof buildPhaseTwo>;
