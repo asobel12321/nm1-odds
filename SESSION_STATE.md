@@ -2,7 +2,7 @@
 
 ## Objective
 
-Restore automatic NM1 score/model updates after the site stopped at its 17 November snapshot.
+Display supported final records through the first exact 100% qualification row, ending at 14–10 in the current snapshot.
 
 ## Branch
 
@@ -10,7 +10,7 @@ codex/ffbb-refresh-release (release record after codex/restore-ffbb-refresh) in 
 
 ## Current Status
 
-On 21 November, identified refresh failures on 18–20 November: a venue reversal collapsed the Laval–Les Sables legs into one ID (155 fixtures), and the main FFBB page lost its standings table. Fixed both; a complete live refresh passed with 13 teams, 156 fixtures and 75 validated boxes. Vitré now 6–5 and top-seven 70.92%. Published through PR12, merged as aefb03124a109f694b2ba8d4210edfd1d8356663. Production homepage/API verified November 21 data, 6–5 record, 70.9% odds and an explicit derived-standings label. Build flagged Next 16.4.2 advisory. Updated manifests/lockfile to 16.4.6; patched builds and all 48 tests passed in GitHub and Vercel. Manual refresh workflow 44899504254 succeeded end to end and saved the validated current snapshot.
+30 December 2026: display-only filter implemented on codex/win-target-range. Calculations unchanged. Build/CI/release pending.
 
 ## Files Changed
 
@@ -51,3 +51,6 @@ Until FFBB restores standings rows, records/positions are derived and labeled ac
 ## Next Steps
 
 Release complete. Live hourly and scheduled daily refreshes use the repaired importer. The successful manual workflow is https://github.com/asobel12321/nm1-odds/actions/runs/44899504254. Canonical Active checkout synced.
+
+
+Latest task: src/app/page.tsx now slices supported rows through the first noPlayoffs === 0 row, instead of filtering by proximity to expected wins. Current rows are 11–13, 12–12, 13–11, 14–10.
