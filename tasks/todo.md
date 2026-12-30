@@ -80,4 +80,4 @@ Published PR12 on 21 November 2026. The source had removed standings rows and re
 ## Win-target display range
 
 - [x] Replace the likely-record window with supported records through the first exact 100% qualification estimate, inclusive.
-- [ ] Verify and publish; current display should end at 14–10.
+- [x] Verify and publish; current display ends at 14–10.
