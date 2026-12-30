@@ -42,7 +42,6 @@ export default async function Home() {
     (g) => g.home === focusId || g.away === focusId,
   );
   const odds = result.playoffOdds[focusId];
-  const ranks = result.rankHist[focusId];
   const expectedWins = result.winHist[focusId].reduce(
     (sum, p, i) => sum + p * i,
     0,
@@ -232,39 +231,6 @@ export default async function Home() {
               Power rating is adjusted net efficiency in points per 100
               possessions; positive means above the Group B average.
             </p>
-          </div>
-        </section>
-        <section className="distribution-section">
-          <div className="section-heading">
-            <div>
-              <span className="eyebrow">THE RANGE OF OUTCOMES</span>
-              <h2>Where could Vitré finish?</h2>
-            </div>
-            <span className="muted small">Green positions qualify</span>
-          </div>
-          <div className="rank-chart">
-            {ranks.map((p, i) => (
-              <div className="rank-column" key={i}>
-                <span className="bar-value">{(100 * p).toFixed(1)}%</span>
-                <div className="bar-well">
-                  <div
-                    className={
-                      i < PLAYOFF_CUTOFF ? "rank-bar qualifying" : "rank-bar"
-                    }
-                    style={{
-                      height: `${Math.max(1, (p / Math.max(...ranks)) * 100)}%`,
-                    }}
-                  />
-                </div>
-                <span
-                  className={
-                    i < PLAYOFF_CUTOFF ? "rank-label green" : "rank-label"
-                  }
-                >
-                  {i + 1}
-                </span>
-              </div>
-            ))}
           </div>
         </section>
         <section className="bottom-grid">

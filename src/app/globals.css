@@ -453,48 +453,6 @@ h3 {
   color: var(--muted);
   line-height: 1.8;
 }
-.distribution-section {
-  padding: 30px 0 38px;
-  border-top: 1px solid var(--line);
-}
-.rank-chart {
-  display: flex;
-  gap: 13px;
-  padding: 12px 8px 0;
-}
-.rank-column {
-  flex: 1;
-  text-align: center;
-  min-width: 0;
-}
-.bar-well {
-  height: 120px;
-  position: relative;
-  display: flex;
-  align-items: end;
-  justify-content: center;
-  border-bottom: 1px solid var(--line);
-  margin-top: 12px;
-}
-.rank-bar {
-  width: 70%;
-  max-width: 56px;
-  background: #c5ccbc;
-  border-radius: 3px 3px 0 0;
-}
-.rank-bar.qualifying {
-  background: #59815a;
-}
-.bar-value {
-  font-size: 10px;
-  color: var(--muted);
-  font-variant-numeric: tabular-nums;
-}
-.rank-label {
-  display: block;
-  font-size: 11px;
-  margin-top: 13px;
-}
 .bottom-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -734,20 +692,6 @@ h3 {
   }
   .standings {
     font-size: 11px;
-  }
-  .rank-chart {
-    gap: 5px;
-    padding-left: 0;
-    padding-right: 0;
-  }
-  .bar-value {
-    font-size: 7px;
-  }
-  .bar-well {
-    height: 90px;
-  }
-  .rank-label {
-    font-size: 9px;
   }
   .bottom-grid {
     grid-template-columns: 1fr;

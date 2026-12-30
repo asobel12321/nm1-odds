@@ -32,3 +32,6 @@ Release complete; Active checkout synced.
 
 ## Phase 2 guide · 30 December 2026
 Branch codex/phase-two. Added /phase-2, homepage navigation, a shared sampler result accessor and carry-over tests. All 50 local tests passed. Article 1 retains direct results between same-group teams. Lower-group projections assume the actual 13-team schedule. Verify the hosted build and live route after merge.
+
+## Qualification-only homepage
+Phase 2 guide verified live in PR14, including scenario selection and reset. On codex/qualification-only the homepage keeps the qualify/miss split and drops the finish histogram and unused styles. Simulation and standings unchanged.
